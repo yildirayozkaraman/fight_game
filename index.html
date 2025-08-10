@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savaş Oyunu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚔️ Savaş Oyunu ⚔️</h1>
+            <p>Düşmanı yenmek için bir savaşçı seçin!</p>
+        </header>
+
+        <div class="game-section">
+            <div class="fighters-container">
+                <h2>🎯 Savaşçılarınız</h2>
+                <div class="fighters-grid">
+                    <div class="fighter-card" data-fighter="0">
+                        <div class="fighter-avatar">🦸‍♂️</div>
+                        <h3 id="fighter1-name">Savaşçı 1</h3>
+                        <div class="stats">
+                            <div class="stat">
+                                <span class="stat-label">Can:</span>
+                                <span class="stat-value" id="fighter1-hp">-</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Güç:</span>
+                                <span class="stat-value" id="fighter1-power">-</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="fighter-card" data-fighter="1">
+                        <div class="fighter-avatar">🦸‍♀️</div>
+                        <h3 id="fighter2-name">Savaşçı 2</h3>
+                        <div class="stats">
+                            <div class="stat">
+                                <span class="stat-label">Can:</span>
+                                <span class="stat-value" id="fighter2-hp">-</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Güç:</span>
+                                <span class="stat-value" id="fighter2-power">-</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="fighter-card" data-fighter="2">
+                        <div class="fighter-avatar">🦸‍♂️</div>
+                        <h3 id="fighter3-name">Savaşçı 3</h3>
+                        <div class="stats">
+                            <div class="stat">
+                                <span class="stat-label">Can:</span>
+                                <span class="stat-value" id="fighter3-hp">-</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Güç:</span>
+                                <span class="stat-value" id="fighter3-power">-</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="enemy-container">
+                <h2>👹 Düşman</h2>
+                <div class="enemy-card">
+                    <div class="enemy-avatar">👹</div>
+                    <h3 id="enemy-name">Ork</h3>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-label">Can:</span>
+                            <span class="stat-value" id="enemy-hp">120</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Güç:</span>
+                            <span class="stat-value" id="enemy-power">20</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="battle-section">
+            <div class="selected-fighter" id="selected-fighter-display">
+                <p>Bir savaşçı seçin</p>
+            </div>
+            
+            <div class="battle-controls">
+                <button id="start-battle" class="btn btn-primary" disabled>⚔️ Savaşı Başlat</button>
+                <button id="reset-game" class="btn btn-secondary">🔄 Yeni Oyun</button>
+            </div>
+
+            <div class="battle-log" id="battle-log">
+                <h3>📜 Savaş Günlüğü</h3>
+                <div class="log-content" id="log-content">
+                    <p>Oyun başlamak için bir savaşçı seçin...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
